@@ -1,0 +1,6 @@
+flask
+nltk
+google-genai
+requests
+python-dotenv
+Pillow

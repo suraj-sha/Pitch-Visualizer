@@ -1,0 +1,11 @@
+.env
+venv/
+__pycache__/
+*.pyc
+static/images/scene_*.png
+pip_log.txt
+.gemini/
+.agents/
+.agent/
+_agents/
+_agent/
